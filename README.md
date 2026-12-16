@@ -5,7 +5,7 @@
 
 - 👯 I’m looking to collaborate on **any IT-related topic**
 
-- 📫 How to reach me **maxwell_noroes@gmail.com**
+- 📫 How to reach me **noroesmaxwell@gmail.com**
 
 - ⚡ Fun fact **I like playing Hearthstone**
 
